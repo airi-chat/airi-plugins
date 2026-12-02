@@ -5,12 +5,14 @@ WhatsApp workspace: read how your chats are going, and prepare WhatsApp
 templates, follow-up scenarios and campaigns as drafts your team reviews in
 Airi.
 
-| Plugin                            | Works in                                   |
-| --------------------------------- | ------------------------------------------ |
-| [`airi-chat`](plugins/airi-chat/) | Claude Code, Claude (web, desktop), Cowork |
+| Plugin                            | Works in                                          |
+| --------------------------------- | ------------------------------------------------- |
+| [`airi-chat`](plugins/airi-chat/) | Claude Code, Claude (web, desktop, Cowork), Codex |
 
 Every plugin uses the same Airi connector, `https://www.airi.chat/api/mcp`.
-Any app that supports MCP connectors with sign-in can connect to it directly.
+Any app that supports MCP connectors with sign-in (ChatGPT included) can
+connect to it directly. What it offers is listed in
+[`catalog/airi-mcp.json`](catalog/airi-mcp.json).
 
 ## Install
 
@@ -32,6 +34,19 @@ Add the connector: Customize → Connectors → Add custom connector, URL
 once for everyone. To get the skills too, upload a zip of
 [`plugins/airi-chat`](plugins/airi-chat/) under Customize → Plugins.
 
+**Codex**
+
+```
+codex plugin marketplace add airi-chat/airi-plugins
+codex plugin add airi-chat@airi
+codex mcp login airi
+```
+
+**ChatGPT**
+
+Add a custom MCP server with the URL `https://www.airi.chat/api/mcp` and
+OAuth, then sign in with Airi.
+
 ## What Airi shares
 
 When you connect, Airi asks you to pick one workspace and shows what the app
@@ -48,7 +63,8 @@ may do.
 Remove an app at any time in Airi: Settings → API & webhooks → Connected apps.
 
 [Privacy policy](https://www.airi.chat/privacy) ·
-[Terms](https://www.airi.chat/terms)
+[Terms](https://www.airi.chat/terms) ·
+[Contributing](CONTRIBUTING.md)
 
 ## License
 
