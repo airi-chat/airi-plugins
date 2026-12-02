@@ -1,0 +1,17 @@
+{
+  "name": "airi",
+  "owner": {
+    "name": "Airi.chat",
+    "url": "https://www.airi.chat"
+  },
+  "metadata": {
+    "description": "Airi.chat plugins for AI apps: work with your Airi WhatsApp workspace from Claude."
+  },
+  "plugins": [
+    {
+      "name": "airi-chat",
+      "source": "./plugins/airi-chat",
+      "description": "Read your Airi.chat WhatsApp workspace and prepare template, scenario and campaign drafts."
+    }
+  ]
+}

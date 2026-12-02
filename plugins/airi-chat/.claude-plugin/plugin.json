@@ -1,0 +1,12 @@
+{
+  "name": "airi-chat",
+  "version": "0.1.0",
+  "description": "Work with your Airi.chat WhatsApp workspace: read chats, analytics, campaigns, templates and scenarios, and prepare template, scenario and campaign drafts that your team reviews and sends in Airi.",
+  "author": {
+    "name": "Airi.chat",
+    "url": "https://www.airi.chat"
+  },
+  "homepage": "https://www.airi.chat",
+  "license": "Apache-2.0",
+  "keywords": ["whatsapp", "crm", "campaigns", "analytics", "mcp"]
+}
